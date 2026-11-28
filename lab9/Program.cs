@@ -11,13 +11,13 @@ class Time
     public double Minut
     {
         private get { return minut; }
-        set { if (value > 0) minut = value; }
+        set { if (value > 0) minut = value;}
     }
     private double second;
     public double Second
     {
         private get { return second; }
-        set { if (value > 0) second = value; }
+        set { if (value > 0) second = value;}
     }
     public Time(double _m, double _s)
     {
