@@ -1,5 +1,5 @@
 ﻿//уровень Базовый 6 вариант
-Console.WriteLine("Введите количество минуты:");
+Console.WriteLine("Введите количество минут:");
 double m = double.Parse(Console.ReadLine()!);
 Console.WriteLine("Введите количество секунд:");
 double s = double.Parse(Console.ReadLine()!);
@@ -30,6 +30,6 @@ class Time
     }
     public void Print()
     {
-        Console.WriteLine($"Количество: минут {minut} секунд {second}, общее количество секунд {secondInTime()}");
+        Console.WriteLine($"Количество: минут {minut} и секунд {second}, общее количество секунд {secondInTime()}");
     }
 }
