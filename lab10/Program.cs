@@ -30,7 +30,7 @@ class Time
         Minut = _m;
         Second = _s;
     }
-     double secondInTime()
+    private double secondInTime()
     {
         return minut * 60 + second;
     }
