@@ -1,4 +1,5 @@
-﻿using System.Text.RegularExpressions;
+﻿//средний
+using System.Text.RegularExpressions;
 Console.WriteLine("Введите строку:");
 string text = Console.ReadLine()!;
 string pattern = @"-\+";

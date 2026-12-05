@@ -1,4 +1,5 @@
-﻿//try
+﻿//базовый
+//try
 //{
 //    Console.Write("Введите U:");
 //    double U = double.Parse(Console.ReadLine());

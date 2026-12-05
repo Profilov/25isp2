@@ -1,5 +1,5 @@
-﻿using Librarylab6;
-
+﻿//базовый
+using Librarylab6;
 Random rnd = new Random();
 int[,] mas = new int[6, 6];
 

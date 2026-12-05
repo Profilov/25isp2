@@ -1,4 +1,5 @@
-﻿Console.WriteLine("Введите a:");
+﻿//средний
+Console.WriteLine("Введите a:");
 Console.WriteLine("Введите b:");
 double a= double.Parse(Console.ReadLine());
 double b = double.Parse(Console.ReadLine());

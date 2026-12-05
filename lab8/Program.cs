@@ -1,4 +1,5 @@
-﻿Magazin[] comps = new Magazin[5];
+﻿//средний
+Magazin[] comps = new Magazin[5];
 for (int i = 0; i < comps.Length; i++)
 {
     Console.Write("Введите название продукта:");

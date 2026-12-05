@@ -1,5 +1,5 @@
 ﻿using System;
-
+//базовый
 Work[] comps = new Work[5];
 for (int i = 0; i < comps.Length; i++)
 {

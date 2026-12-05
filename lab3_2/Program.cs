@@ -1,4 +1,5 @@
-﻿Console.WriteLine("Введите n:");
+﻿//средний
+Console.WriteLine("Введите n:");
 Console.WriteLine("Введите x:");
 int n = int.Parse(Console.ReadLine());
 int x = int.Parse(Console.ReadLine());

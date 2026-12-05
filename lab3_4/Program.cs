@@ -1,4 +1,5 @@
-﻿Console.WriteLine("|        x       |       y      |");
+﻿//средний
+Console.WriteLine("|        x       |       y      |");
 Console.WriteLine("---------------------------------");
 for (double x = Math.PI; x <= 2 * Math.PI; x += 0.2)
 {

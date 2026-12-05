@@ -1,4 +1,5 @@
-﻿Random random = new Random();
+﻿//высокий
+Random random = new Random();
 int[] mas1 = new int[7];
 int[] mas2 = new int[9];
 for (int i = 0; i < mas1.Length; i++)

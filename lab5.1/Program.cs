@@ -1,4 +1,5 @@
-﻿Random rnd = new Random();
+﻿//средний
+Random rnd = new Random();
 char[] mas = new char[rnd.Next(5, 25)];
 for (int i = 0; i < mas.Length; i++)
 {
