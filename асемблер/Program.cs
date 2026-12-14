@@ -90,7 +90,7 @@ action:
     add eax, edx
 next:
     inc i
-    jmp loop_start
+    jmp for_start
 for_end:
     ret
 main endp
