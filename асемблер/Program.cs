@@ -97,34 +97,35 @@ main endp
 end
 
 //FPU
-.data
-    a       real8 10.0
-    b       real8 2.0
-    c       real8 62.0
-    n1      real8 4.0
-    n2      real8 31.0
-    n3      real8 0.0
+option casemap:none
 
+.data
+    a real8 20.0
+    b real8 2.0
+    c real8 62.0
+    n1 real8 4.0
+    n2 real8 1.0
+    n3 real8 31.0
+    result real8 ?
 .code
 main proc
-    finit
-
     fld a
     fld b
-    fmul n1
-    fsubp st(1), st(0)
-    fld1
-    fsubp st(1), st(0)
-
+    fld n1
+    fmul
+    fsub
+    fld n2
+    fsub
     fld c
-    fdiv n2
+    fld n3
+    fdiv
     fld a
-    fmul b
-    faddp st(1), st(0)
-
-    fdivp st(1), st(0)
-    fstp n3
-
+    fld b
+    fmul
+    fadd
+    fdiv
+    fstp result
     ret
 main endp
 end
+
