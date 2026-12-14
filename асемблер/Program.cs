@@ -78,7 +78,7 @@ for_start:
     mov edx, [rbx + rsi * 4]
     cmp edx, 0
     jl check
-    jmp inc_i
+    jmp next
 check:
     cmp edx, ecx
     jle action
