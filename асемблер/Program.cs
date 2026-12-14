@@ -78,17 +78,17 @@ for_start:
     mov edx, [rbx + rsi * 4]
     cmp edx, 0
     jl check
-    jmp next
+    jmp inc_i
 check:
     cmp edx, ecx
     jle action
-    jmp next
+    jmp inc_i
 action:
     mov edi, edx
     imul edx, edx
     imul edx, edi
     add eax, edx
-next:
+inc_i:
     inc i
     jmp for_start
 for_end:
