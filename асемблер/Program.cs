@@ -77,7 +77,7 @@ for_start:
     movzx rsi, i
     mov edx, [rbx + rsi * 4]
     cmp edx, 0
-    jl check_cond
+    jl check
     jmp inc_i
 check:
     cmp edx, ecx
