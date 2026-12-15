@@ -59,9 +59,9 @@ end
 //3
 .data
     numbers dword -11, 21, -44, 13, 26, 12, -19, 30
-    i       dw 0
-    d       dword -55
-    c       dword 23
+    i dw 0
+    d dword -55
+    c dword 23
 .code
 main proc
     lea rbx, numbers
